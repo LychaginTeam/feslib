@@ -29,7 +29,7 @@ We also recommend that you read the article:
 [Batov, A. V., Galyaev, I. A., Kostiuchek, M. I. & Salnikov, A. M. Some Features of the Modified Solid–Liquid–Vapor Equation of State. Lobachevskii J Math 45, 1905–1916 (2024)](https://doi.org/10.1134/S1995080224602078)
 
 In addition to these models, `feslib` also provides tools to work with virial equations of state and virial coefficients for real gases. The `appr_example.ipynb` notebook and the data in the `data/` directory demonstrate how to fit the virial coefficients \(B_1(T)\) and \(B_2(T)\) for methane using data from the `data/` directory.
-[Batov, A., Kostiuchek, M., Salnikov, A. & Galyaev, I. Using the Virial Equation of State to Approximate Methane Data. in 2024 17th International Conference on Management of Large-Scale System Development (MLSD) 1–4 (IEEE, Moscow, Russian Federation, 2024).](https://doi:10.1109/MLSD61779.2024.10739643.)
+[Batov, A., Kostiuchek, M., Salnikov, A. & Galyaev, I. Using the Virial Equation of State to Approximate Methane Data. in 2024 17th International Conference on Management of Large-Scale System Development (MLSD) 1–4 (IEEE, Moscow, Russian Federation, 2024).](https://doi.org/10.1109/MLSD61779.2024.10739643)
 
 
 ## Example scripts
@@ -65,6 +65,7 @@ Alternatively, you can install feslib via pip
 [Alexey Batov](https://www.ipu.ru/node/82) (batov@ipu.ru),
 [Anton Salnikov](https://www.ipu.ru/staff/salnikov) (salnikov@ipu.ru),
 [Ivan Galyaev](https://www.ipu.ru/node/49970) (ivan.galyaev@yandex.ru),
+[Yaroslav Zakora](https://www.ipu.ru/node/84466) (zakora@ipu.ru),
 [Valentin Lychagin](https://www.ipu.ru/node/457) (valentin.lychagin@uit.no)
 
 ## How to cite
@@ -72,6 +73,8 @@ Alternatively, you can install feslib via pip
 If you use this library in your research, please cite the following works:
 
 - Lychagin, V. *Thermodynamics as a theory of measurement*. Journal of Geometry and Physics 172, 104430 (2022). doi:10.1016/j.geomphys.2021.104430.
+- V. Lychagin (2026). [On application of jet geometry in thermodynamics and on management of thermodynamic processes](https://doi.org/10.1016/j.geomphys.2026.105907). *Journal of Geometry and Physics*, 228, 105907.
 - Galyaev, I.A., Kostiuchek, M.I., Batov, A.V. et al. *Critical Phenomena of Massieu–Plank Potential for Gas Mixtures Described by the Beattie–Bridgeman Equations of State*. Lobachevskii J Math 44, 3919–3926 (2023). doi:10.1134/S1995080223090093.
 - Batov, A. V., Galyaev, I. A., Kostiuchek, M. I. & Salnikov, A. M. *Some Features of the Modified Solid–Liquid–Vapor Equation of State*. Lobachevskii J Math 45, 1905–1916 (2024). doi:10.1134/S1995080224602078.
 - Batov, A., Kostiuchek, M., Salnikov, A. & Galyaev, I. *Using the Virial Equation of State to Approximate Methane Data*. in 2024 17th International Conference on Management of Large-Scale System Development (MLSD) 1–4 (IEEE, Moscow, Russian Federation, 2024). doi:10.1109/MLSD61779.2024.10739643.
+- Закора Я. С., Сальников А. М., Батов А. В. *Представление вириального уравнения состояния в форме джетов*. MLSD 2026 (in Russian).
