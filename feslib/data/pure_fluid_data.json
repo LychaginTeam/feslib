@@ -1,0 +1,8 @@
+{
+    "ethane": {
+        "formula": "C2H6",
+        "Tc": 305.322,
+        "Pc": 4872200,
+        "acentric_factor": 0.099
+    }
+}
